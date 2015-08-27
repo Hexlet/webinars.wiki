@@ -1,6 +1,0 @@
-* [youtube](https://www.youtube.com/user/HexletUniversity)
-* [slack](http://slack-ru.hexlet.io/)
-* [twitter](http://twitter.com/HexletHQ)
-* [facebook](https://www.facebook.com/Hexlet)
-* [vkontakte](https://vk.com/hexlet)
-* [google+](https://plus.google.com/b/108226937214888198279/+HexletOrg/posts)
