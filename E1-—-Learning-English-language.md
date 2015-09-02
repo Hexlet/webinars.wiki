@@ -15,5 +15,5 @@ _(July 30, 2015)_
 ### Заметки и ссылки
 
 * [italki: изучение языков по скайпу](http://www.italki.com/)
-* [«Как учить английский всю жизнь» (доклад Рахима на Улькемпе](http://freetonik.com/blog/all/english-at-ulcamp14/)
+* [«Как учить английский всю жизнь» (доклад Рахима на Улькемпе)](http://freetonik.com/blog/all/english-at-ulcamp14/)
 * [Словарь сленга](http://www.urbandictionary.com/)
