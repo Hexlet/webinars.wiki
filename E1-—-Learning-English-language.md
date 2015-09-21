@@ -8,7 +8,7 @@
 
 ### Запись
 
-[![Learning English language](http://img.youtube.com/vi/6anMRUWEGVg/0.jpg)](https://www.youtube.com/watch?v=6anMRUWEGVg "Learning English language")
+[![Learning English language](http://img.youtube.com/vi/9YI8sS8meqM/0.jpg)](https://www.youtube.com/watch?v=9YI8sS8meqM "Learning English language")
 
 _(July 30, 2015)_
 
