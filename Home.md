@@ -25,3 +25,11 @@
 
 1. [Learning English language](https://github.com/Hexlet/webinars/wiki/E1-%E2%80%94-Learning-English-language)
 2. [Words, learning and exams](https://github.com/Hexlet/webinars/wiki/E2-%E2%80%94-Exams,-words-and-context)
+
+### Выступления Кирилла Мокевнина
+
+1. [Ментальное программирование](https://www.youtube.com/watch?v=EEq1wdM2M2w)
+2. [Формирование инженерной культуры](https://www.youtube.com/watch?v=W7GlELjRODw)
+
+### Лекции Рахима Давлеткалиева
+1. [Что такое алгоритмы](http://habrahabr.ru/post/173385/)
