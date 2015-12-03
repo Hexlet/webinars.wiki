@@ -1,7 +1,4 @@
-## Предстоящий вебинар: Сообщество
-дата и время: 27 ноября, 2015, 20:30 МСК / [Ссылка на трансляцию](https://plus.google.com/b/108226937214888198279/events/c4o5buiajut0j8sohpopl58o7qc?hl=en-GB)
-
-Поговорим о формировании локального сообщества программистов и ИТ-шников, как и зачем участвовать в жизни сообщества. Поговорим о пилотном старте локального сообщества пользователей Хекслета.
+## Предстоящий вебинар: еще не назначен
 
 #### Как не пропустить ближайший вебинар?
 
@@ -18,6 +15,7 @@
 5. [Тестирование и TDD](https://github.com/Hexlet/webinars/wiki/5-%E2%80%94-%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-TDD)
 6. [Экстремальное программирование](https://github.com/Hexlet/webinars/wiki/6-%E2%80%94-%D0%AD%D0%BA%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 7. [Математика для программиста](https://github.com/Hexlet/webinars/wiki/7-%E2%80%94-%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0)
+8. [Сообщество](https://github.com/Hexlet/webinars/wiki/8-%E2%80%94-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE)
 
 ([ютуб-плейлист со всеми прошлыми вебинарами](https://www.youtube.com/playlist?list=PLo6puixMwuSPfJVVXKhLkHCymzEQAKxjr))
 
