@@ -28,6 +28,7 @@
 
 1. [Ментальное программирование](https://www.youtube.com/watch?v=EEq1wdM2M2w)
 2. [Формирование инженерной культуры](https://www.youtube.com/watch?v=W7GlELjRODw)
+3. [Как бороться со сложностью в UI](https://www.youtube.com/watch?v=SduoWEXqeAg&feature=youtu.be&t=4h53m26s)
 
 ### Лекции Рахима Давлеткалиева
 1. [Что такое алгоритмы](http://habrahabr.ru/post/173385/)
