@@ -1,7 +1,4 @@
-## Предстоящий вебинар: Рабочее окружение и продуктивность
-11 декабря 2015, 20:30 (МСК) / [Ссылка на трансляцию](https://plus.google.com/u/0/b/108226937214888198279/events/ck9ht7hrc94uguork946pnrfhpk)
-
-Поговорим о настройке рабочего окружения, инструментах, софте, работе в команде и личной продуктивности. Расскажем про то, как налажена удаленная работа в команде Хекслета.
+## Предстоящий вебинар: еще не назначен
 
 #### Как не пропустить ближайший вебинар?
 
@@ -19,6 +16,7 @@
 6. [Экстремальное программирование](https://github.com/Hexlet/webinars/wiki/6-%E2%80%94-%D0%AD%D0%BA%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 7. [Математика для программиста](https://github.com/Hexlet/webinars/wiki/7-%E2%80%94-%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0)
 8. [Сообщество](https://github.com/Hexlet/webinars/wiki/8-%E2%80%94-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE)
+9. [Рабочее окружение и продуктивность](https://github.com/Hexlet/webinars/wiki/9-%E2%80%94-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B5-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
 
 ([ютуб-плейлист со всеми прошлыми вебинарами](https://www.youtube.com/playlist?list=PLo6puixMwuSPfJVVXKhLkHCymzEQAKxjr))
 
