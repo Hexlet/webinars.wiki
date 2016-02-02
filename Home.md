@@ -1,7 +1,4 @@
-## Предстоящий вебинар: Интервью с CTO и со-основателем Wheely.com Иваном Самсоновым
-29 января 2016 года / [Ссылка на трансляцию](https://plus.google.com/events/cbn8hv6m5uu46sdd87dn4j4ml54)
-
-Интервью с CTO и со-основателем Wheely.com Иваном Самсоновым. Поговорим про то, как Иван стал разработчиком, как создавал свою компанию, про найм людей и много еще чего интересного.
+## Предстоящий вебинар: еще не назначен
 
 #### Как не пропустить ближайший вебинар?
 
@@ -21,6 +18,7 @@
 8. [Сообщество](https://github.com/Hexlet/webinars/wiki/8-%E2%80%94-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE)
 9. [Рабочее окружение и продуктивность](https://github.com/Hexlet/webinars/wiki/9-%E2%80%94-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B5-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
 10. [Экосистемы языков программирования](https://github.com/Hexlet/webinars/wiki/10-%E2%80%94-%D0%AD%D0%BA%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+11. [Интервью с CTO и со основателем Wheely.com Иваном Самсоновым](https://github.com/Hexlet/webinars/wiki/11-%E2%80%94-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8C%D1%8E-%D1%81-CTO-%D0%B8-%D1%81%D0%BE-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%BC-Wheely.com-%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%BC-%D0%A1%D0%B0%D0%BC%D1%81%D0%BE%D0%BD%D0%BE%D0%B2%D1%8B%D0%BC
 
 ([ютуб-плейлист со всеми прошлыми вебинарами](https://www.youtube.com/playlist?list=PLo6puixMwuSPfJVVXKhLkHCymzEQAKxjr))
 
@@ -33,7 +31,12 @@
 
 1. [Ментальное программирование](https://www.youtube.com/watch?v=EEq1wdM2M2w)
 2. [Формирование инженерной культуры](https://www.youtube.com/watch?v=W7GlELjRODw)
-3. [Как бороться со сложностью в UI](https://www.youtube.com/watch?v=SduoWEXqeAg&feature=youtu.be&t=4h53m26s)
+3. [Почему сложно программировать UI и как выглядит идеальный фреймворк](https://habrahabr.ru/company/hexlet/blog/275503/)
 
 ### Лекции Рахима Давлеткалиева
 1. [Что такое алгоритмы](http://habrahabr.ru/post/173385/)
+2. [Как учить английский всю жизнь](https://rakh.im/english-at-ulcamp14/)
+3. [Полный цикл разработки на JavaScript](https://rakh.im/js_fullstack/)
+4. [Распределенные эволюционные вычисления](https://rakh.im/distributed_evolutionary_computation/)
+5. [Я не верю в дистанционное обучение](https://rakh.im/no_remote_edu/)
+6. [Почему не нужно делать стартап в онлайн-образовании (с Кириллом)](https://rakh.im/no-online-edu/)
