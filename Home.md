@@ -47,4 +47,4 @@
 3. [Полный цикл разработки на JavaScript](https://rakh.im/js_fullstack/)
 4. [Распределенные эволюционные вычисления](https://rakh.im/distributed_evolutionary_computation/)
 5. [Я не верю в дистанционное обучение](https://rakh.im/no_remote_edu/)
-6. [Почему не нужно делать стартап в онлайн-образовании (с Кириллом)](https://rakh.im/no-online-edu/)
+6. [Почему не нужно делать стартап в онлайн-образовании (доклад на UlCamp с Кириллом)](https://rakh.im/no-online-edu/)
