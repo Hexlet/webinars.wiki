@@ -55,8 +55,9 @@
 
 ### Сервисы для прокачки навыков решения задач
 
-- http://www.braingames.ru/
-- https://leetcode.com/
+- https://ru.hexlet.io/challenges — практика на Хекслете
+- http://www.braingames.ru/ — логические головоломки
+- https://leetcode.com/ 
 - https://www.hackerrank.com/
 - http://www.codewars.com/
 - http://exercism.io/
