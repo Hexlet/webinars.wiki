@@ -49,3 +49,14 @@
 4. [Распределенные эволюционные вычисления](https://rakh.im/distributed_evolutionary_computation/)
 5. [Я не верю в дистанционное обучение](https://rakh.im/no_remote_edu/)
 6. [Почему не нужно делать стартап в онлайн-образовании (доклад на UlCamp с Кириллом)](https://rakh.im/no-online-edu/)
+
+### Книги
+Мы опубликовали список рекомендуемых книг на сайте https://map.hexlet.io/pages/books
+
+### Сервисы для прокачки навыков решения задач
+
+- http://www.braingames.ru/
+- https://leetcode.com/
+- https://www.hackerrank.com/
+- http://www.codewars.com/
+- http://exercism.io/
