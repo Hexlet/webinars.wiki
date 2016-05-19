@@ -35,6 +35,8 @@
 1. [Денис Кривощеков](https://youtu.be/YrXJzD2E6NU)
 2. [Евгений Синицын](https://youtu.be/H8OZ3B2_X3U)
 3. [Данияр Супиев](https://www.youtube.com/watch?v=QirXa-T8C2k)
+4. [Денис Товстоган] (https://youtu.be/YstIUUh6aFU)
+5. [Антон Маркелов] (https://youtu.be/C8SlKzeLAgQ)
 
 ### Выступления Кирилла Мокевнина
 
