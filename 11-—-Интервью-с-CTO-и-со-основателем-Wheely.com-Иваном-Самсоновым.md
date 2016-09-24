@@ -7,7 +7,7 @@
 [![Экосистемы языков программирования](http://img.youtube.com/vi/kRtZOJbjBF0/0.jpg)](https://www.youtube.com/watch?v=kRtZOJbjBF0 "рабочее окружение и продуктивность")
 
 ### Ссылки
-* [Wheely](eely.com)
+* [Wheely](http://wheely.com)
 * [Github Ивана](https://github.com/kronos/)
 * [Твиттер Ивана](https://twitter.com/kronos_vano)
 * [hashicorp](https://www.hashicorp.com/)
