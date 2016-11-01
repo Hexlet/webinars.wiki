@@ -45,3 +45,5 @@ https://archive.org/download/15StatefulVsStateless/15_stateful_vs_stateless.mp3
 
 16. Интервью с Катериной Гавриловой
 https://archive.org/download/16KaterinaGavrilova/16_katerina_gavrilova.mp3
+
+17. Интервью с Константином Осиповым https://archive.org/download/17KonstantinOsipov/17_konstantin_osipov.mp3
