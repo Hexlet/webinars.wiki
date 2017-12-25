@@ -41,8 +41,9 @@
 ### Выступления Кирилла Мокевнина
 
 1. [Ментальное программирование](https://www.youtube.com/watch?v=EEq1wdM2M2w)
-2. [Формирование инженерной культуры](https://www.youtube.com/watch?v=W7GlELjRODw)
-3. [Почему сложно программировать UI и как выглядит идеальный фреймворк](https://habrahabr.ru/company/hexlet/blog/275503/)
+2. [Ментальное программирование 2.0](https://devconf.ru/ru/offers/offer/328)
+3. [Формирование инженерной культуры](https://www.youtube.com/watch?v=W7GlELjRODw)
+4. [Почему сложно программировать UI и как выглядит идеальный фреймворк](https://habrahabr.ru/company/hexlet/blog/275503/)
 
 ### Лекции Рахима Давлеткалиева
 1. [Что такое алгоритмы](http://habrahabr.ru/post/173385/)
